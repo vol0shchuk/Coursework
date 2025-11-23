@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Марко Іванченко",
+    "role": "Машинне навчання",
+    "rating": 4.9,
+    "students": 2400,
+    "image": "https://img.freepik.com/free-photo/close-up-portrait-handsome-smiling-young-man-white-t-shirt-blurry-outdoor-nature_176420-6305.jpg?semt=ais_incoming&w=740&q=80"
+  },
+  {
+    "name": "Анастасія Бойко",
+    "role": "Data Scientist",
+    "rating": 4.8,
+    "students": 1900,
+    "image": "https://cdn.pixabay.com/photo/2015/03/03/18/58/woman-657753_1280.jpg"
+  },
+  {
+    "name": "Олег Черненко",
+    "role": "Експерт з Python",
+    "rating": 4.7,
+    "students": 1500,
+    "image": "https://thumbs.dreamstime.com/b/portrait-handsome-smiling-young-man-folded-arms-smiling-joyful-cheerful-men-crossed-hands-isolated-studio-shot-172869765.jpg"
+  },
+  {
+    "name": "Ірина Степанова",
+    "role": "Штучний інтелект",
+    "rating": 4.9,
+    "students": 2600,
+    "image": "https://img.freepik.com/free-photo/young-woman-blue-sweater-autumn-park_1303-11368.jpg?semt=ais_hybrid&w=740&q=80"
+  },
+  {
+    "name": "Рональд Річардс",
+    "role": "UI/UX Дизайнер",
+    "rating": 4.9,
+    "students": 2400,
+    "image": "img/instructor.png"
+  }
+]
